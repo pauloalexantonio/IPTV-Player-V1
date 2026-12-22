@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">IPTV Player</string>
+    <string name="load_list">Listas</string>
+    <string name="favorites">Favoritos</string>
+    <string name="fullscreen">Ecrã inteiro</string>
+    <string name="url_hint">https://exemplo.pt/lista.m3u</string>
+</resources>
